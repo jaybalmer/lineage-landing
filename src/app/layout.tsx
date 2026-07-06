@@ -2,22 +2,22 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Lineage. Community Timelines",
+  title: "Lineage Community Technologies",
   description:
-    "Lineage is a new kind of social platform where people build personal timelines of their journey through a community. Together, those timelines form a collective history.",
+    "Lineage Community Technologies is a Canadian studio building community-first platforms. We make Linestry and develop new concepts for communities to connect and support their members.",
   openGraph: {
-    title: "Lineage. Community Timelines",
+    title: "Lineage Community Technologies",
     description:
-      "A new kind of social platform where personal timelines weave into a shared community history.",
+      "A Canadian studio building community-first platforms. We make Linestry and develop new concepts for communities to connect and support their members.",
     url: "https://lineage.community",
-    siteName: "Lineage",
+    siteName: "Lineage Community Technologies",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lineage. Community Timelines",
+    title: "Lineage Community Technologies",
     description:
-      "A new kind of social platform where personal timelines weave into a shared community history.",
+      "A Canadian studio building community-first platforms. We make Linestry and develop new concepts for communities to connect and support their members.",
   },
   icons: {
     icon: "/favicon.svg",
@@ -31,13 +31,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <head>
-        <link
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
-          rel="stylesheet"
-        />
-      </head>
-      <body className="antialiased">{children}</body>
+      <body>{children}</body>
     </html>
   );
 }
